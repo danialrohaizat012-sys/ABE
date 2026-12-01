@@ -17,7 +17,7 @@
   $("#year").textContent = new Date().getFullYear();
 
   var promo = $("#promoBar");
-  if (C.freeShippingMin) promo.textContent = "🚚 Pos percuma untuk tempahan " + money(C.freeShippingMin) + " ke atas";
+  if (C.freeShippingMin) $("#promoText").textContent = "Pos percuma untuk tempahan " + money(C.freeShippingMin) + " ke atas";
   else promo.hidden = true;
 
   /* ---------- Pakej ---------- */
@@ -25,16 +25,19 @@
   C.packages.forEach(function (p) {
     var label = document.createElement("label");
     label.className = "pkg";
+    var perUnit = p.qty > 1 ? money2(p.price / p.qty) + " / pek" : "";
+    var save = p.was && p.was > p.price ? "Jimat " + money(p.was - p.price) : "";
     label.innerHTML =
       '<input type="radio" name="package" value="' + p.id + '"' + (p.id === C.defaultPackage ? " checked" : "") + ">" +
       '<span class="pkg-body">' +
         '<span class="pkg-radio" aria-hidden="true"></span>' +
-        '<span><span class="pkg-name"></span><span class="pkg-desc"></span></span>' +
-        '<span class="pkg-price">' + (p.was ? "<s>" + money(p.was) + "</s>" : "") + "<strong>" + money(p.price) + "</strong></span>" +
-      "</span>" +
-      (p.badge ? '<span class="pkg-badge"></span>' : "");
-    $(".pkg-name", label).textContent = p.name;
-    $(".pkg-desc", label).textContent = p.desc;
+        '<span><span class="pkg-name"><span class="pkg-name-text"></span>' + (p.badge ? '<span class="pkg-badge"></span>' : "") + '</span>' +
+        '<span class="pkg-desc"></span></span>' +
+        '<span class="pkg-price">' + (p.was ? "<s>" + money(p.was) + "</s>" : "") + "<strong>" + money(p.price) + "</strong>" +
+        (save ? '<span class="pkg-save">' + save + "</span>" : "") + "</span>" +
+      "</span>";
+    $(".pkg-name-text", label).textContent = p.name;
+    $(".pkg-desc", label).textContent = [p.desc, perUnit].filter(Boolean).join(" · ");
     if (p.badge) $(".pkg-badge", label).textContent = p.badge;
     pkgWrap.appendChild(label);
   });
@@ -72,6 +75,7 @@
 
   function render() {
     var o = calc();
+    $("#sumItem").textContent = o.pkg.name + (o.qty > 1 ? " × " + o.qty : "");
     $("#sumSubtotal").textContent = money2(o.subtotal);
     $("#sumShipping").textContent = o.shipping === null ? "Pilih negeri" : (o.shipping === 0 ? "PERCUMA" : money2(o.shipping));
     $("#sumTotal").textContent = money2(o.total);
@@ -127,7 +131,8 @@
   var submitLabel = $("#submitLabel");
   if (!C.checkoutEndpoint) {
     submitLabel.textContent = "Tempah via WhatsApp";
-    $(".secure").textContent = "💬 Tempahan dihantar terus ke WhatsApp kami";
+    $("#secureText").textContent = "Tempahan dihantar terus ke WhatsApp kami";
+    $("#secureIcon").setAttribute("href", "#i-chat");
   }
 
   function buildOrder() {
@@ -189,7 +194,7 @@
       })
       .catch(function (err) {
         submitBtn.disabled = false;
-        submitLabel.textContent = "Teruskan Pembayaran";
+        submitLabel.textContent = "Teruskan pembayaran";
         var m = err && (err.error || err.message);
         showError(m ? "Maaf, pembayaran gagal dimulakan: " + m : "Maaf, ada masalah. Sila cuba lagi atau WhatsApp kami.");
       });
@@ -204,8 +209,8 @@
   soundBtn.addEventListener("click", function () {
     video.muted = !video.muted;
     if (!video.muted) { video.currentTime = 0; video.play(); }
-    soundBtn.classList.toggle("on", !video.muted);
-    $(".sound-icon", soundBtn).textContent = video.muted ? "🔇" : "🔊";
+    soundBtn.setAttribute("aria-pressed", String(!video.muted));
+    $(".sound-icon", soundBtn).setAttribute("href", video.muted ? "#i-mute" : "#i-sound");
     soundBtn.setAttribute("aria-label", video.muted ? "Hidupkan bunyi" : "Matikan bunyi");
   });
   // Main hanya bila kelihatan — jimat bateri & data

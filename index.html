@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ABE Candy — All Black Edition | Kecil Tapi Padu</title>
-  <meta name="description" content="ABE Candy All Black Edition — gula-gula mint premium dengan formula performance. Dibungkus individu, mudah bawa ke mana-mana. Tempah sekarang.">
-  <meta name="theme-color" content="#0b0f08">
+  <title>ABE Candy All Black Edition — Kecil Tapi Padu</title>
+  <meta name="description" content="ABE Candy All Black Edition — gula-gula mint formula performance. Dibungkus individu, mudah bawa ke mana-mana. Tempah sekarang, pos ke seluruh Malaysia.">
+  <meta name="theme-color" content="#0a0c09">
 
   <link rel="canonical" href="https://abecandy.vercel.app/">
   <meta property="og:type" content="website">
@@ -26,22 +26,48 @@
   <meta name="twitter:image" content="https://abecandy.vercel.app/assets/img/og.jpg">
 
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f08'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial' font-weight='900' font-style='italic' font-size='26' text-anchor='middle' fill='%23a3e635'%3EABE%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a0c09'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-style='italic' font-size='26' text-anchor='middle' fill='%23b5f23d'%3EABE%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="preload" as="image" href="assets/img/hero-640.webp" imagesrcset="assets/img/hero-640.webp 640w, assets/img/hero.webp 1080w" imagesizes="(min-width: 720px) 560px, 100vw">
+  <link rel="preload" as="image" href="assets/img/hero-640.webp" imagesrcset="assets/img/hero-640.webp 640w, assets/img/hero.webp 1080w" imagesizes="(min-width: 720px) 600px, 100vw">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-  <div class="promo-bar" id="promoBar">Pos percuma untuk tempahan RM99 ke atas</div>
+  <!-- Ikon SVG -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+      <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.4 7 22l5-3 5 3-1.2-8.6"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></symbol>
+      <symbol id="i-mute" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m22 9-6 6M16 9l6 6"/></symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M10 17h4V5H2v12h3M14 8h4l4 4v5h-2"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="promo-bar" id="promoBar">
+    <svg class="i" aria-hidden="true"><use href="#i-truck"/></svg>
+    <span id="promoText">Pos percuma untuk tempahan RM99 ke atas</span>
+  </div>
 
   <header class="site-header">
-    <a href="#top" class="logo" aria-label="ABE Candy">
-      <span class="logo-small">CANDY</span><span class="logo-big">ABE</span>
+    <a href="#top" class="logo" aria-label="ABE Candy, ke atas">
+      <span class="logo-big">ABE</span><span class="logo-small">Candy</span>
     </a>
     <a href="#order" class="btn btn-sm">Beli</a>
   </header>
@@ -50,146 +76,177 @@
 
     <!-- HERO -->
     <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">All Black Edition · Perisa Mint</p>
-        <h1 class="display">Kecil Tapi <span class="lime">Padu!</span></h1>
-        <p class="lead"><strong>Paling power abad ini.</strong> Gula-gula mint premium dengan <strong>formula performance</strong> — tenaga maksimum, tahan lebih lama, keyakinan meningkat. Hisap jela!</p>
+      <div class="container">
+        <p class="kicker">All Black Edition<span class="dot"></span>Perisa Mint</p>
+        <h1 class="h-display">Kecil tapi<br><em>padu.</em></h1>
+        <p class="lead">Gula-gula mint dengan formula performance. Tenaga maksimum, tahan lebih lama, keyakinan meningkat — dalam satu biji yang muat dalam poket.</p>
+      </div>
 
-        <picture class="hero-img">
-          <img src="assets/img/hero-640.webp"
-               srcset="assets/img/hero-640.webp 640w, assets/img/hero.webp 1080w"
-               sizes="(min-width: 720px) 560px, 100vw"
-               width="1080" height="1080"
-               alt="Pek ABE Candy All Black Edition berwarna hijau dengan daun pudina">
-        </picture>
-
-        <div class="hero-cta">
-          <a href="#order" class="btn btn-lg btn-block">Tempah Sekarang <span aria-hidden="true">→</span></a>
-          <p class="price-hint">Dari <strong id="heroFrom">RM25</strong> sahaja · Bayar online dengan selamat</p>
+      <div class="hero-media">
+        <img src="assets/img/hero-640.webp"
+             srcset="assets/img/hero-640.webp 640w, assets/img/hero.webp 1080w"
+             sizes="(min-width: 720px) 600px, 100vw"
+             width="1080" height="1080"
+             alt="Pek ABE Candy All Black Edition berwarna hijau dengan daun pudina">
+        <div class="price-tag" aria-hidden="true">
+          <span>Dari</span>
+          <strong id="heroFrom">RM25</strong>
         </div>
+      </div>
 
-        <ul class="chips" aria-label="Ciri utama">
-          <li>🇺🇸 Made in USA</li>
-          <li>🌿 Perisa Mint</li>
-          <li>📦 Dibungkus Individu</li>
+      <div class="container">
+        <a href="#order" class="btn btn-lg btn-block">
+          Tempah sekarang
+          <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <ul class="spec-row">
+          <li><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Made in USA</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-leaf"/></svg>Perisa mint</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-box"/></svg>Bungkus individu</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STRIPE (macam jalur pada pembungkus) -->
+    <div class="stripe" aria-hidden="true">
+      <div class="stripe-track">
+        <span>Made in USA</span><span>Performance Formula</span><span>Mint Flavor</span><span>All Black Edition</span>
+        <span>Made in USA</span><span>Performance Formula</span><span>Mint Flavor</span><span>All Black Edition</span>
+      </div>
+    </div>
+
+    <!-- POWER -->
+    <section class="section">
+      <div class="container">
+        <header class="sec-head">
+          <span class="sec-num">01</span>
+          <h2 class="h-section">Paling power<br><em>abad ini.</em></h2>
+        </header>
+        <ul class="power-grid">
+          <li><svg class="i i-lg" aria-hidden="true"><use href="#i-bolt"/></svg><b>Tenaga maksimum</b></li>
+          <li><svg class="i i-lg" aria-hidden="true"><use href="#i-timer"/></svg><b>Tahan lebih lama</b></li>
+          <li><svg class="i i-lg" aria-hidden="true"><use href="#i-target"/></svg><b>Focus berkualiti</b></li>
+          <li><svg class="i i-lg" aria-hidden="true"><use href="#i-award"/></svg><b>Keyakinan meningkat</b></li>
         </ul>
       </div>
     </section>
 
     <!-- VIDEO -->
-    <section class="section section-dark">
-      <div class="container">
-        <h2 class="display-sm">Kalau Nak Kuat,<br><span class="lime">Jangan Main-Main.</span></h2>
+    <section class="section section-alt">
+      <div class="container video-layout">
+        <header class="sec-head">
+          <span class="sec-num">02</span>
+          <h2 class="h-section">Kalau nak kuat,<br><em>jangan main-main.</em></h2>
+          <p class="sec-sub">Kenalkan maskot kami. Dia tak suka orang yang separuh jalan.</p>
+        </header>
         <div class="video-wrap">
           <video id="mascotVideo" class="video" playsinline muted loop autoplay preload="metadata"
                  poster="assets/img/video-poster.jpg" width="720" height="1280">
             <source src="assets/video/abe-mascot.mp4" type="video/mp4">
           </video>
-          <button class="sound-btn" id="soundBtn" type="button" aria-label="Hidupkan bunyi">
-            <span class="sound-icon" aria-hidden="true">🔇</span><span class="sound-label">Tap untuk bunyi</span>
+          <button class="sound-btn" id="soundBtn" type="button" aria-label="Hidupkan bunyi" aria-pressed="false">
+            <svg class="i" aria-hidden="true"><use class="sound-icon" href="#i-mute"/></svg>
+            <span class="sound-label">Bunyi</span>
           </button>
         </div>
-      </div>
-    </section>
-
-    <!-- POWER -->
-    <section class="section">
-      <div class="container">
-        <p class="eyebrow center">Formula Performance</p>
-        <h2 class="display-sm center">Paling Power <span class="lime">Abad Ini</span></h2>
-        <div class="power-grid">
-          <div class="power"><span class="power-icon" aria-hidden="true">⚡</span><b>Tenaga Maksimum</b></div>
-          <div class="power"><span class="power-icon" aria-hidden="true">⏱️</span><b>Tahan Lebih Lama</b></div>
-          <div class="power"><span class="power-icon" aria-hidden="true">🎯</span><b>Focus Berkualiti</b></div>
-          <div class="power"><span class="power-icon" aria-hidden="true">💪</span><b>Keyakinan Meningkat</b></div>
-        </div>
-        <a href="#order" class="btn btn-lg btn-block power-cta">Nak Power? Tempah Sekarang</a>
       </div>
     </section>
 
     <!-- KENAPA ABE -->
     <section class="section">
       <div class="container">
-        <p class="eyebrow center">Kenapa ABE?</p>
-        <h2 class="display-sm center">Satu Biji. <span class="lime">Terus Rasa.</span></h2>
-        <div class="features">
-          <article class="feature">
-            <div class="feature-icon" aria-hidden="true">🌿</div>
-            <h3>Rasa Mint Menyegarkan</h3>
-            <p>Ekstrak pudina yang sejuk dan segar — nafas pun yakin.</p>
-          </article>
-          <article class="feature">
-            <div class="feature-icon" aria-hidden="true">⚡</div>
-            <h3>Formula Performance</h3>
-            <p>Gabungan kopi, ginseng, protein terhidrolisis dan enzim.</p>
-          </article>
-          <article class="feature">
-            <div class="feature-icon" aria-hidden="true">🛡️</div>
-            <h3>Kualiti Terjamin</h3>
-            <p>Pembungkusan premium yang kedap dan kemas.</p>
-          </article>
-          <article class="feature">
-            <div class="feature-icon" aria-hidden="true">🎒</div>
-            <h3>Mudah Bawa</h3>
-            <p>Dibungkus secara individu. Masuk poket, dompet atau dashboard.</p>
-          </article>
-        </div>
+        <header class="sec-head">
+          <span class="sec-num">03</span>
+          <h2 class="h-section">Satu biji.<br><em>Terus rasa.</em></h2>
+        </header>
+        <ul class="rows">
+          <li>
+            <svg class="i i-lg" aria-hidden="true"><use href="#i-leaf"/></svg>
+            <div><h3>Rasa mint menyegarkan</h3><p>Ekstrak pudina yang sejuk dan segar — nafas pun yakin.</p></div>
+          </li>
+          <li>
+            <svg class="i i-lg" aria-hidden="true"><use href="#i-bolt"/></svg>
+            <div><h3>Formula performance</h3><p>Kopi, ginseng, protein terhidrolisis dan enzim dalam satu biji.</p></div>
+          </li>
+          <li>
+            <svg class="i i-lg" aria-hidden="true"><use href="#i-shield"/></svg>
+            <div><h3>Kualiti terjamin</h3><p>Pembungkusan premium yang kedap dan kemas.</p></div>
+          </li>
+          <li>
+            <svg class="i i-lg" aria-hidden="true"><use href="#i-bag"/></svg>
+            <div><h3>Mudah bawa</h3><p>Dibungkus secara individu. Masuk poket, dompet atau dashboard kereta.</p></div>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- BAHAN -->
-    <section class="section section-dark">
+    <section class="section section-alt">
       <div class="container">
-        <p class="eyebrow center">Bahan Premium</p>
-        <h2 class="display-sm center">Apa Dalam <span class="lime">ABE?</span></h2>
-        <img class="poster" loading="lazy" decoding="async"
-             src="assets/img/ingredients-640.webp"
-             srcset="assets/img/ingredients-640.webp 640w, assets/img/ingredients.webp 1080w"
-             sizes="(min-width: 720px) 560px, 100vw" width="1080" height="1080"
-             alt="Bahan ABE Candy: kopi, gula perang, delima, ekstrak pudina, ekstrak ginseng, protein terhidrolisis dan enzim">
-        <ul class="ingredients">
-          <li><span>☕</span><b>Kopi</b><small>Sumber tenaga semula jadi</small></li>
-          <li><span>🌱</span><b>Ekstrak Ginseng</b><small>Ekstrak botani premium</small></li>
-          <li><span>🍯</span><b>Gula Perang</b><small>Pemanis semula jadi</small></li>
-          <li><span>💪</span><b>Protein Terhidrolisis</b><small>Sumber protein premium</small></li>
-          <li><span>🍎</span><b>Delima</b><small>Kaya antioksidan</small></li>
-          <li><span>⚗️</span><b>Enzim</b><small>Komponen formula</small></li>
-          <li class="wide"><span>🌿</span><b>Ekstrak Pudina</b><small>Rasa mint yang menyegarkan</small></li>
-        </ul>
+        <header class="sec-head">
+          <span class="sec-num">04</span>
+          <h2 class="h-section">Apa dalam<br><em>ABE?</em></h2>
+        </header>
+        <dl class="ingredients">
+          <div><dt>Kopi</dt><dd>Sumber tenaga semula jadi</dd></div>
+          <div><dt>Ekstrak ginseng</dt><dd>Ekstrak botani premium</dd></div>
+          <div><dt>Protein terhidrolisis</dt><dd>Sumber protein premium</dd></div>
+          <div><dt>Enzim</dt><dd>Komponen formula</dd></div>
+          <div><dt>Delima</dt><dd>Kaya antioksidan</dd></div>
+          <div><dt>Gula perang</dt><dd>Pemanis semula jadi</dd></div>
+          <div><dt>Ekstrak pudina</dt><dd>Rasa mint yang menyegarkan</dd></div>
+        </dl>
+        <figure class="figure">
+          <img loading="lazy" decoding="async"
+               src="assets/img/ingredients-640.webp"
+               srcset="assets/img/ingredients-640.webp 640w, assets/img/ingredients.webp 1080w"
+               sizes="(min-width: 720px) 600px, 100vw" width="1080" height="1080"
+               alt="Infografik bahan ABE Candy">
+        </figure>
       </div>
     </section>
 
     <!-- HISAP JELA -->
     <section class="section">
       <div class="container">
-        <h2 class="display-sm center">Hisap Jela <span class="lime">ABE Candy!</span></h2>
-        <img class="poster" loading="lazy" decoding="async"
-             src="assets/img/hisap-jela-640.webp"
-             srcset="assets/img/hisap-jela-640.webp 640w, assets/img/hisap-jela.webp 1080w"
-             sizes="(min-width: 720px) 560px, 100vw" width="1080" height="1080"
-             alt="Poster Hisap Jela ABE Candy All Black Edition">
+        <header class="sec-head">
+          <span class="sec-num">05</span>
+          <h2 class="h-section">Hisap jela<br><em>ABE Candy.</em></h2>
+        </header>
+        <figure class="figure">
+          <img loading="lazy" decoding="async"
+               src="assets/img/hisap-jela-640.webp"
+               srcset="assets/img/hisap-jela-640.webp 640w, assets/img/hisap-jela.webp 1080w"
+               sizes="(min-width: 720px) 600px, 100vw" width="1080" height="1080"
+               alt="Poster Hisap Jela ABE Candy All Black Edition">
+        </figure>
         <ol class="steps">
-          <li><b>Koyak</b> pembungkus individu.</li>
-          <li><b>Hisap</b> perlahan-lahan — jangan kunyah.</li>
-          <li><b>Rasa</b> segar mint dan nikmati harinya.</li>
+          <li><b>Koyak</b><span>Buka pembungkus individu.</span></li>
+          <li><b>Hisap</b><span>Perlahan-lahan. Jangan kunyah.</span></li>
+          <li><b>Rasa</b><span>Segar mint, terus padu.</span></li>
         </ol>
       </div>
     </section>
 
     <!-- IMPORT PREMIUM -->
-    <section class="section section-dark">
+    <section class="section section-alt">
       <div class="container">
-        <h2 class="display-sm center">Gaya Import <span class="lime">Premium</span></h2>
-        <img class="poster" loading="lazy" decoding="async"
-             src="assets/img/import-640.webp"
-             srcset="assets/img/import-640.webp 640w, assets/img/import.webp 1080w"
-             sizes="(min-width: 720px) 560px, 100vw" width="1080" height="1080"
-             alt="Dua pek ABE Candy dengan gula-gula hitam berkilat">
+        <header class="sec-head">
+          <span class="sec-num">06</span>
+          <h2 class="h-section">Gaya import<br><em>premium.</em></h2>
+        </header>
+        <figure class="figure">
+          <img loading="lazy" decoding="async"
+               src="assets/img/import-640.webp"
+               srcset="assets/img/import-640.webp 640w, assets/img/import.webp 1080w"
+               sizes="(min-width: 720px) 600px, 100vw" width="1080" height="1080"
+               alt="Dua pek ABE Candy dengan gula-gula hitam berkilat">
+        </figure>
         <ul class="checks">
-          <li>Pembungkusan Premium</li>
-          <li>Perisa Pudina Segar</li>
-          <li>Reka Bentuk Eksklusif</li>
-          <li>Dibungkus Secara Individu</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pembungkusan premium</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Perisa pudina segar</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reka bentuk eksklusif</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Dibungkus secara individu</li>
         </ul>
       </div>
     </section>
@@ -197,127 +254,151 @@
     <!-- TESTIMONI -->
     <section class="section" id="testimoni">
       <div class="container">
-        <p class="eyebrow center">Testimoni</p>
-        <h2 class="display-sm center">Dah Cuba? <span class="lime">Memang Padu.</span></h2>
-        <img class="poster" loading="lazy" decoding="async"
-             src="assets/img/testimoni-640.webp"
-             srcset="assets/img/testimoni-640.webp 640w, assets/img/testimoni.webp 800w"
-             sizes="(min-width: 720px) 560px, 100vw" width="800" height="800"
-             alt="Testimoni pelanggan ABE Candy melalui WhatsApp: paling power abad ini">
-        <div class="quotes">
-          <blockquote>“Abe candy tu memang padu. Paling power abad nih, tak cari lain dah.”</blockquote>
-        </div>
-        <a href="#order" class="btn btn-lg btn-block power-cta">Saya Nak Cuba!</a>
+        <header class="sec-head">
+          <span class="sec-num">07</span>
+          <h2 class="h-section">Dah cuba?<br><em>Memang padu.</em></h2>
+        </header>
+        <blockquote class="quote">
+          <p>“Abe candy tu memang padu. Paling power abad nih, tak cari lain dah.”</p>
+          <cite>Pelanggan, melalui WhatsApp</cite>
+        </blockquote>
+        <figure class="figure">
+          <img loading="lazy" decoding="async"
+               src="assets/img/testimoni-640.webp"
+               srcset="assets/img/testimoni-640.webp 640w, assets/img/testimoni.webp 800w"
+               sizes="(min-width: 720px) 600px, 100vw" width="800" height="800"
+               alt="Tangkapan skrin testimoni pelanggan ABE Candy di WhatsApp">
+        </figure>
       </div>
     </section>
 
     <!-- ORDER -->
     <section class="section order" id="order">
       <div class="container">
-        <p class="eyebrow center">Tempahan</p>
-        <h2 class="display-sm center">Pilih <span class="lime">Pakej</span></h2>
+        <header class="sec-head">
+          <span class="sec-num">08</span>
+          <h2 class="h-section">Buat<br><em>tempahan.</em></h2>
+        </header>
 
         <form id="orderForm" class="order-form" novalidate>
-          <fieldset class="packages" id="packages">
-            <legend class="sr-only">Pakej</legend>
-            <!-- diisi oleh main.js dari config.js -->
-          </fieldset>
+          <div class="step">
+            <h3 class="step-title"><span>1</span>Pilih pakej</h3>
+            <fieldset class="packages" id="packages">
+              <legend class="sr-only">Pakej</legend>
+              <!-- diisi oleh main.js dari config.js -->
+            </fieldset>
 
-          <div class="qty-row">
-            <span>Kuantiti set</span>
-            <div class="stepper">
-              <button type="button" id="qtyMinus" aria-label="Kurang">−</button>
-              <input id="qty" name="qty" type="number" inputmode="numeric" min="1" max="20" value="1" aria-label="Kuantiti">
-              <button type="button" id="qtyPlus" aria-label="Tambah">+</button>
+            <div class="qty-row">
+              <label for="qty">Bilangan set</label>
+              <div class="stepper">
+                <button type="button" id="qtyMinus" aria-label="Kurangkan">−</button>
+                <input id="qty" name="qty" type="number" inputmode="numeric" min="1" max="20" value="1">
+                <button type="button" id="qtyPlus" aria-label="Tambah">+</button>
+              </div>
             </div>
           </div>
 
-          <h3 class="form-title">Maklumat Penghantaran</h3>
+          <div class="step">
+            <h3 class="step-title"><span>2</span>Alamat penghantaran</h3>
 
-          <label class="field">
-            <span>Nama penuh</span>
-            <input name="name" autocomplete="name" required maxlength="80" placeholder="cth: Ahmad bin Ali">
-          </label>
-          <label class="field">
-            <span>No. telefon</span>
-            <input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="cth: 0123456789" pattern="^(\+?6?0)[0-9\- ]{8,12}$">
-          </label>
-          <label class="field">
-            <span>E-mel <em>(untuk resit)</em></span>
-            <input name="email" type="email" inputmode="email" autocomplete="email" placeholder="nama@email.com">
-          </label>
-          <label class="field">
-            <span>Alamat</span>
-            <textarea name="address" autocomplete="street-address" required rows="2" maxlength="200" placeholder="No. rumah, jalan, taman"></textarea>
-          </label>
-          <div class="field-row">
             <label class="field">
-              <span>Poskod</span>
-              <input name="postcode" inputmode="numeric" autocomplete="postal-code" required pattern="^[0-9]{5}$" maxlength="5" placeholder="12345">
+              <span>Nama penuh</span>
+              <input name="name" autocomplete="name" required maxlength="80" placeholder="Ahmad bin Ali">
             </label>
             <label class="field">
-              <span>Bandar</span>
-              <input name="city" autocomplete="address-level2" required maxlength="50">
+              <span>No. telefon</span>
+              <input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="012 345 6789" pattern="^(\+?6?0)[0-9\- ]{8,12}$">
+            </label>
+            <label class="field">
+              <span>E-mel <em>pilihan, untuk resit</em></span>
+              <input name="email" type="email" inputmode="email" autocomplete="email" placeholder="nama@email.com">
+            </label>
+            <label class="field">
+              <span>Alamat</span>
+              <textarea name="address" autocomplete="street-address" required rows="2" maxlength="200" placeholder="No. rumah, jalan, taman"></textarea>
+            </label>
+            <div class="field-row">
+              <label class="field">
+                <span>Poskod</span>
+                <input name="postcode" inputmode="numeric" autocomplete="postal-code" required pattern="^[0-9]{5}$" maxlength="5" placeholder="50000">
+              </label>
+              <label class="field">
+                <span>Bandar</span>
+                <input name="city" autocomplete="address-level2" required maxlength="50">
+              </label>
+            </div>
+            <label class="field">
+              <span>Negeri</span>
+              <select name="state" id="state" required>
+                <option value="" disabled selected>Pilih negeri</option>
+                <option>Johor</option><option>Kedah</option><option>Kelantan</option><option>Melaka</option>
+                <option>Negeri Sembilan</option><option>Pahang</option><option>Perak</option><option>Perlis</option>
+                <option>Pulau Pinang</option><option>Selangor</option><option>Terengganu</option>
+                <option>W.P. Kuala Lumpur</option><option>W.P. Putrajaya</option>
+                <option data-zone="sabahSarawak">Sabah</option>
+                <option data-zone="sabahSarawak">Sarawak</option>
+                <option data-zone="sabahSarawak">W.P. Labuan</option>
+              </select>
             </label>
           </div>
-          <label class="field">
-            <span>Negeri</span>
-            <select name="state" id="state" required>
-              <option value="" disabled selected>Pilih negeri</option>
-              <option>Johor</option><option>Kedah</option><option>Kelantan</option><option>Melaka</option>
-              <option>Negeri Sembilan</option><option>Pahang</option><option>Perak</option><option>Perlis</option>
-              <option>Pulau Pinang</option><option>Selangor</option><option>Terengganu</option>
-              <option>W.P. Kuala Lumpur</option><option>W.P. Putrajaya</option>
-              <option data-zone="sabahSarawak">Sabah</option>
-              <option data-zone="sabahSarawak">Sarawak</option>
-              <option data-zone="sabahSarawak">W.P. Labuan</option>
-            </select>
-          </label>
 
-          <div class="summary" aria-live="polite">
-            <div><span>Subtotal</span><span id="sumSubtotal">RM0.00</span></div>
-            <div><span>Penghantaran</span><span id="sumShipping">—</span></div>
-            <div class="total"><span>Jumlah</span><span id="sumTotal">RM0.00</span></div>
+          <div class="step">
+            <h3 class="step-title"><span>3</span>Bayar</h3>
+            <dl class="summary" aria-live="polite">
+              <div><dt id="sumItem">Pakej</dt><dd id="sumSubtotal">RM0.00</dd></div>
+              <div><dt>Penghantaran</dt><dd id="sumShipping">—</dd></div>
+              <div class="total"><dt>Jumlah</dt><dd id="sumTotal">RM0.00</dd></div>
+            </dl>
+
+            <p class="form-error" id="formError" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-lg btn-block" id="submitBtn">
+              <span id="submitLabel">Teruskan pembayaran</span>
+              <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+            <p class="secure">
+              <svg class="i" aria-hidden="true"><use id="secureIcon" href="#i-lock"/></svg>
+              <span id="secureText">Pembayaran selamat melalui FPX dan kad (Billplz)</span>
+            </p>
           </div>
-
-          <p class="form-error" id="formError" role="alert" hidden></p>
-
-          <button type="submit" class="btn btn-lg btn-block" id="submitBtn">
-            <span id="submitLabel">Teruskan Pembayaran</span>
-          </button>
-          <p class="secure">🔒 Pembayaran selamat melalui FPX / kad (Billplz)</p>
         </form>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section section-dark">
+    <section class="section section-alt">
       <div class="container">
-        <h2 class="display-sm center">Soalan <span class="lime">Lazim</span></h2>
+        <header class="sec-head">
+          <span class="sec-num">09</span>
+          <h2 class="h-section">Soalan<br><em>lazim.</em></h2>
+        </header>
         <div class="faq">
           <details>
-            <summary>Bila barang akan sampai?</summary>
+            <summary>Bila barang akan sampai?<svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
             <p>Tempahan diproses dalam 1–2 hari bekerja. Semenanjung biasanya 2–4 hari bekerja, Sabah/Sarawak 4–7 hari bekerja.</p>
           </details>
           <details>
-            <summary>Boleh bayar macam mana?</summary>
-            <p>Online banking (FPX) dan kad debit/kredit melalui Billplz. Pautan resit akan dihantar selepas bayaran berjaya.</p>
+            <summary>Boleh bayar macam mana?<svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p>Online banking (FPX) dan kad debit/kredit melalui Billplz. Resit dihantar selepas bayaran berjaya.</p>
           </details>
           <details>
-            <summary>Berapa biji sehari?</summary>
+            <summary>Berapa biji sehari?<svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
             <p>Hisap sebiji bila perlu. Jangan melebihi saranan pada pembungkusan.</p>
           </details>
           <details>
-            <summary>Ada kesan sampingan?</summary>
+            <summary>Ada kesan sampingan?<svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
             <p>Mengandungi kafein (kopi) dan ginseng. Tidak disyorkan untuk kanak-kanak, wanita hamil/menyusu, atau individu yang sensitif kafein atau mempunyai masalah kesihatan — dapatkan nasihat doktor dahulu.</p>
           </details>
           <details>
-            <summary>Packaging discreet tak?</summary>
+            <summary>Packaging discreet tak?<svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
             <p>Ya. Setiap parcel dibungkus kemas tanpa label produk di luar.</p>
           </details>
         </div>
 
-        <a class="wa-link" id="waLink" href="#" target="_blank" rel="noopener">💬 Ada soalan lain? WhatsApp kami</a>
+        <a class="wa-link" id="waLink" href="#" target="_blank" rel="noopener">
+          <svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>
+          Ada soalan lain? WhatsApp kami
+        </a>
       </div>
     </section>
 
@@ -325,8 +406,8 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p class="logo logo-footer"><span class="logo-small">CANDY</span><span class="logo-big">ABE</span></p>
-      <p class="copy">© <span id="year">2026</span> ABE Candy. Hak cipta terpelihara.</p>
+      <p class="logo"><span class="logo-big">ABE</span><span class="logo-small">Candy</span></p>
+      <p class="copy">© <span id="year">2026</span> ABE Candy</p>
     </div>
   </footer>
 
@@ -336,7 +417,10 @@
       <small>Dari</small>
       <strong id="stickyFrom">RM25</strong>
     </div>
-    <a href="#order" class="btn btn-block">Beli Sekarang</a>
+    <a href="#order" class="btn btn-block">
+      Beli sekarang
+      <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </a>
   </div>
 
   <script src="assets/js/config.js"></script>
