@@ -294,7 +294,7 @@ p { margin: 0; }
 /* Footer */
 .site-footer { padding: 36px 0 28px; text-align: center; }
 .logo-footer { justify-content: center; display: flex; margin-bottom: 12px; }
-.disclaimer { font-size: 12px; color: var(--muted); line-height: 1.5; }
+
 .copy { font-size: 12px; color: var(--muted); margin-top: 10px; }
 
 /* Sticky CTA */
