@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Status Pembayaran — ABE Candy</title>
+  <meta name="theme-color" content="#0b0f08">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    body { padding-bottom: 0; }
+    .ty { min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 40px 0; }
+    .ty-icon { font-size: 64px; margin-bottom: 12px; }
+    .ty .lead { margin: 14px 0 24px; }
+    .ty .bill { font-size: 13px; color: var(--muted); margin-top: 16px; }
+    .ty .btn + .btn { margin-top: 12px; }
+    .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--line); box-shadow: none; }
+  </style>
+</head>
+<body>
+  <main class="ty">
+    <div class="container">
+      <div class="ty-icon" id="icon" aria-hidden="true">⏳</div>
+      <h1 class="display-sm" id="title">Menyemak…</h1>
+      <p class="lead" id="msg"></p>
+      <a class="btn btn-lg btn-block" id="primary" href="/">Kembali ke laman utama</a>
+      <a class="btn btn-lg btn-block btn-ghost" id="wa" href="#" target="_blank" rel="noopener">💬 WhatsApp kami</a>
+      <p class="bill" id="bill" hidden></p>
+    </div>
+  </main>
+
+  <script src="assets/js/config.js"></script>
+  <script>
+    (function () {
+      var C = window.ABE_CONFIG;
+      var q = new URLSearchParams(location.search);
+      var status = q.get("status");
+      var bill = q.get("bill");
+      var $ = function (id) { return document.getElementById(id); };
+
+      var views = {
+        paid: ["✅", "Terima <span class='lime'>Kasih!</span>", "Pembayaran berjaya. Tempahan anda sedang diproses dan akan dipos dalam 1–2 hari bekerja. Resit dihantar oleh Billplz."],
+        failed: ["⚠️", "Pembayaran <span class='lime'>Tidak Berjaya</span>", "Tiada caj dibuat. Sila cuba semula atau WhatsApp kami untuk bantuan."],
+        invalid: ["❓", "Status <span class='lime'>Tidak Disahkan</span>", "Kami tidak dapat mengesahkan pembayaran ini. Jika anda telah dicaj, sila WhatsApp kami bersama no. bil di bawah."]
+      };
+      var v = views[status] || views.invalid;
+      $("icon").textContent = v[0];
+      $("title").innerHTML = v[1];
+      $("msg").textContent = v[2];
+      if (status === "failed") { $("primary").href = "/#order"; $("primary").textContent = "Cuba Bayar Semula"; }
+      if (bill) { $("bill").hidden = false; $("bill").textContent = "No. bil: " + bill; }
+
+      var waText = "Salam, saya nak tanya status tempahan ABE Candy" + (bill ? " (bil " + bill + ")" : "") + ".";
+      $("wa").href = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(waText);
+    })();
+  </script>
+</body>
+</html>

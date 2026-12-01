@@ -1,0 +1,8 @@
+{
+  "name": "abe-candy",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ABE Candy landing page + Billplz checkout (Vercel)",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "vercel dev" }
+}

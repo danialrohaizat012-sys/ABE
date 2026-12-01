@@ -123,6 +123,24 @@ p { margin: 0; }
 .section-dark { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .poster { border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line), 0 16px 48px rgba(0,0,0,.5); margin: 0 auto; }
 
+/* Power */
+.power-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.power {
+  display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;
+  padding: 18px 10px; border-radius: var(--radius);
+  background: var(--card); border: 1px solid var(--line);
+}
+.power b { font-weight: 900; font-style: italic; text-transform: uppercase; font-size: 15px; line-height: 1.15; }
+.power-icon {
+  width: 54px; height: 54px; display: grid; place-items: center; font-size: 24px;
+  border-radius: 50%; border: 2px solid var(--lime); box-shadow: 0 0 18px var(--lime-glow);
+}
+.power-cta { margin-top: 20px; }
+.quotes blockquote {
+  margin: 18px 0 0; padding: 14px 16px; border-left: 4px solid var(--lime);
+  background: var(--card); border-radius: 0 12px 12px 0; font-style: italic; font-weight: 600;
+}
+
 /* Video */
 .video-wrap {
   position: relative; max-width: 360px; margin: 0 auto;

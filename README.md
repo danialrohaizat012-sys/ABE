@@ -1,37 +1,42 @@
-# ABE Candy — Landing Page
+# ABE Candy — Landing Page (Vercel + Billplz)
 
-Landing page jualan satu produk (mobile-first). HTML/CSS/JS statik, tiada build step.
+Landing page jualan satu produk, mobile-first. Frontend statik + 3 serverless function untuk Billplz.
 
 ```
-index.html
+index.html               landing page
+terima-kasih.html        status selepas bayar
+assets/js/config.js      HARGA, pakej, kos pos, WhatsApp (dikongsi frontend & backend)
+assets/js/main.js        logik borang
 assets/css/style.css
-assets/js/config.js   ← harga, pakej, kos pos, WhatsApp, endpoint Billplz
-assets/js/main.js
-assets/img/           ← gambar WebP (640 & 1080)
-assets/video/         ← video maskot (720p, ~1.3MB)
+api/create-bill.js       POST — sahkan tempahan, kira semula harga, cipta bil Billplz
+api/billplz-callback.js  Billplz → server (sahkan X-Signature; tempat letak notifikasi)
+api/billplz-return.js    Billplz → pelanggan (sahkan signature → terima-kasih.html)
+lib/                     kod kongsi
 ```
 
-## Edit harga / pakej
-Semua dalam `assets/js/config.js`. Harga sekarang **contoh sahaja** — sahkan dengan pemilik.
+## 1. Deploy ke Vercel
+1. vercel.com → **Add New → Project** → import repo `ABE`.
+2. Framework preset: **Other**. Tiada build command. Deploy.
 
-## Pembayaran
-- `checkoutEndpoint: ""` → borang hantar tempahan ke WhatsApp (mod sementara).
-- Bila Billplz siap, isi `checkoutEndpoint` dengan URL backend. Frontend akan `POST` JSON:
+## 2. Harga
+Edit `assets/js/config.js` (pakej, `price`, `was`, kos pos, `freeShippingMin`, `whatsapp`).
+Server guna fail yang sama, jadi harga yang dicaj = harga yang dipaparkan.
 
-```json
-{
-  "package_id": "p3", "package_name": "3 Pek", "qty": 1,
-  "subtotal": 65, "shipping": 0, "total": 65,
-  "customer": { "name": "", "phone": "60123456789", "email": null,
-                "address": "", "postcode": "", "city": "", "state": "" }
-}
-```
+## 3. Hidupkan Billplz
+1. Billplz dashboard → **Settings → Keys & Integration**: ambil *API Secret Key* dan *X Signature Key*
+   (hidupkan X Signature). Cipta **Collection** dan salin ID-nya.
+2. Vercel → Project → **Settings → Environment Variables** (lihat `.env.example`):
+   `BILLPLZ_API_KEY`, `BILLPLZ_COLLECTION_ID`, `BILLPLZ_X_SIGNATURE`,
+   `BILLPLZ_SANDBOX=true` (uji dulu di billplz-sandbox.com), `SITE_URL` (pilihan).
+3. Dalam `config.js`, tukar `checkoutEndpoint: "/api/create-bill"` dan push.
+4. Uji bayar di sandbox → bila OK, tukar key ke production dan `BILLPLZ_SANDBOX=false`, redeploy.
 
-Backend mesti **kira semula jumlah di server** (jangan percaya `total` dari browser), cipta bil Billplz
-(`POST /api/v3/bills`, amaun dalam sen), dan pulangkan `{ "url": "<billplz bill url>" }`.
-Secret key Billplz hanya di server — jangan letak dalam `config.js`.
+Selagi `checkoutEndpoint` kosong, borang hantar tempahan ke WhatsApp.
 
-## Jalankan secara lokal
+Alamat pelanggan disimpan dalam bil (Reference 1 & 2), jadi semua tempahan boleh dilihat di dashboard Billplz.
+Sahkan bayaran melalui dashboard / callback — bukan dari page terima kasih sahaja.
+
+## Lokal
 ```bash
-python3 -m http.server 8000
+npx vercel dev
 ```
